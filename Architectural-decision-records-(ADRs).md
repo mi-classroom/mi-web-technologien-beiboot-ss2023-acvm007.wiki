@@ -1,0 +1,1 @@
+Auf dieser Seite finden Sie die einzelnen ADRs zu den Technologie-Entscheidungen. Dabei werden keine ADRs entfernt, sondern nur als "SUPERSEDED" markiert und mit einem Link zu dem neuen ADR versehen.
