@@ -1,7 +1,7 @@
 <ol>
 <li>
 <details open>
-<summary>Architectural decision records</summary>
+<summary><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Architectural-decision-records-(ADRs)'>Architectural decision records</a></summary>
 <ol>
 <li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-1:-Implementierungsansatz'>ADR 1: Implementierungsansatz</a></li>
 <li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-2:-L%C3%B6sungen-zur-Implementierung-einer-PWA'>ADR 2: Lösungen zur Implementierung einer PWA</a></li>
