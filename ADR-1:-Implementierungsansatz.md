@@ -11,7 +11,7 @@ Es kamen mehrere Implementierungsansätze zum Einsatz.
 3. Die Implementierung als Progressive Web-App (PWA)
 
 ## Entscheidung
-Um beide Plattformen (Smartphone und Desktop) zu bedienen, wurde sich für die Implementierung einer PWA entschieden. PWAs könne gnaz normal im Browser aufgerufen werden und funktionieren dann wie eine normale Web-App. PWAs können aber auch installiert werden und ermöglichen so auch eine Nutzung im Offline Betrieb.
+Um beide Plattformen (Smartphone und Desktop) zu bedienen, wurde sich für die Implementierung einer PWA entschieden. PWAs könne ganz normal im Browser aufgerufen werden und funktionieren dann wie eine normale Web-App. PWAs können aber auch installiert werden und ermöglichen so auch eine Nutzung im Offline Betrieb.
 
 ## Konsequenzen
 Durch die Implementierung als PWA entstehen technische Herausforderungen, die in den folgenden ADRs abgewägt und gelöst werden.
