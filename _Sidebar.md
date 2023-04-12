@@ -10,5 +10,5 @@
 </ol>
 </details>
 </li>
-<li>[Zeiterfassung](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Zeiterfassung)</li>
+<li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Zeiterfassung'>Zeiterfassung</a></li>
 </ol>
