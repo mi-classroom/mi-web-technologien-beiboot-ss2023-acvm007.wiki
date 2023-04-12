@@ -10,4 +10,5 @@
 </ol>
 </details>
 </li>
+<li>[Zeiterfassung](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Zeiterfassung)</li>
 </ol>
