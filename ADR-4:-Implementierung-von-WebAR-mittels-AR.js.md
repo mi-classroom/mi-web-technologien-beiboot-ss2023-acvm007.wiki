@@ -10,7 +10,7 @@ Es gibt zwei Optionen zur Implementierung von WebAR
 2. WebXR
 
 ## Entscheidung
-Es wurde sich dazu entschieden, AR.js zu verwenden, da es HTML Komponenten bereitstellt und somit das Nutzen von JS in der einfachsten Implementierung vermeidet.
+Es wurde sich für AR.js entschieden, da diese Library Marker based Tracking unterstützt.
 
 ## Konsequenzen
-Durch das Nutzen von AR.js muss das Endgerät WebGL und WebRTC unterstützen. ältere Geräte werden also nicht unterstütz. Ausserdem funktioniert AR.js nich im mobilen Firefox, weshalb auf Chrome zurückgegriffen werden muss.
+Durch das Nutzen von AR.js muss das Endgerät WebGL und WebRTC unterstützen. Ältere Geräte werden also nicht unterstütz. Ausserdem funktioniert AR.js, zumindest das Marker Based TTracking, nicht unbedingt im mobilen Firefox, weshalb auf Chrome zurückgegriffen werden muss.
