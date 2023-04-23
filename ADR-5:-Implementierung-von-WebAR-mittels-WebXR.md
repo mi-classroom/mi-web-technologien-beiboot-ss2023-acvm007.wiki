@@ -13,3 +13,5 @@ Es gibt zwei Optionen zur Implementierung von WebAR
 Da AR.js nur direkt im Body einer Seite verwendet werden kann ist die Nutzung mittels eines Frameworks nicht möglich. Deshalb wurde sich für WebXR zur Implementierung entschieden.
 
 ## Konsequenzen
+Da es für WebXR auch speziell Tutorials für VueJS gibt, ist die Implementierungsmöglichkeit mithilfe eines Frameworks zumindest möglich und 
+die Entwicklungszeit wird stark reduziert.
