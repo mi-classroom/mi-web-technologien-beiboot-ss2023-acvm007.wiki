@@ -6,7 +6,8 @@
 <li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-1:-Implementierungsansatz'>ADR 1: Implementierungsansatz</a></li>
 <li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-2:-L%C3%B6sungen-zur-Implementierung-einer-PWA'>ADR 2: Lösungen zur Implementierung einer PWA</a></li>
 <li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-3:-VueJS-als-Frontend-Framework'>ADR 3: VueJS als Frontend Framework</a></li>
-<li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-4:-Implementierung-von-WebAR'>ADR 4: Implementierung von WebAR</a></li>
+<li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-4:-Implementierung-von-WebAR'>ADR 4: Implementierung von WebAR mittels AR.js</a></li>
+<li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-5:-Implementierung-von-WebAR-mittels-WebXR'>ADR 5: Implementierung von WebAR mittels WebXR</a></li>
 </ol>
 </details>
 </li>
