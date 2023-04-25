@@ -10,7 +10,7 @@ Ab einer Distanz von einem Meter war bei Firefox das Objekt ziemlich gnau auf de
 Beim Testen mit der Desktop Webcam waren sowohl die Proportionen des Geometrischen Objekts falsch, als auch die Position in Bezug auf den Marker.
 
 ## Audio
-In der Entwicklungsumgebung und ausgehend von einem Desktop PC funktioniert das Abspielen eines Songs super sobald der gewählte Marker ins Bild kommt. Auf dem getesteten Android Gerät war es weder in Firefox noch in Chrome möglich das entsprechende Lied abzuspielen. Was zum aktuellen Zeitpunkt nicht klappt, ist das beenden des Audio wenn der Marker das Bild verlässt. Es ist momentan ein komplettes neu Laden der Seit vonnöten.
+In der Entwicklungsumgebung und ausgehend von einem Desktop PC funktioniert das Abspielen eines Songs super sobald der gewählte Marker ins Bild kommt. Auf dem getesteten Android Gerät war es nur sporadisch m"glich den Song zu starten. Was zum aktuellen Zeitpunkt nicht klappt, ist das beenden des Audio wenn der Marker das Bild verlässt. Es ist momentan ein komplettes neu Laden der Seit vonnöten.
 
 # Location Based Tracking
 Bei dem Loacation Based Ansatz ist zu bemerken, dass dieser nur in Firefox funktioniert. Die Positionierung erfolgt auf den GPS Daten des Nutzers und setzt das Objekt Nördlich der ursprünglichen Koordinaten, sodass es dem Nutzer seiner Initialposition direkt gegenüber ist und verschwindet sobald dieser sich rumdreht oder anderweitig entfernt. Aufgrund dieser strikten Positionierung ist dieses Feature nur mit einem Smartphone zu erkennen. Auf Firefox kannes sein, dass ein FPS Error geworfen wird, was dazu führt, dass die initialen GPS Koordinaten nicht geändert werden.
