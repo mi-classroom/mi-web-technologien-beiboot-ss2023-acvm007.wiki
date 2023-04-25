@@ -19,4 +19,4 @@ Bei dem Loacation Based Ansatz ist zu bemerken, dass dieser nur in Firefox funkt
 Das Tracking des geometrischen Objekt klappt sehr gut (Android).
 
 ## Audio
-Dieses Feature konnte noch nicht implementiert werdcen, da dies mit den ANgedachten Methoden aufgrund des GPS Fehlers in Firefox nicht funktioniert.
+Dieses Feature konnte noch nicht implementiert werden, da dies mit den Angedachten Methoden aufgrund des GPS Fehlers in Firefox nicht funktioniert. Die Idee ist, das ["gpsupdate"](https://ar-js-org.github.io/AR.js-Docs/location-based/#projection-details) Event von Ar.js hierfür zu nutzen.
