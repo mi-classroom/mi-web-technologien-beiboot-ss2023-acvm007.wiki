@@ -10,7 +10,7 @@
 </ol>
 </details>
 </li>
-<li><a href="https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/w%C3%A4hrend-der-Basisimplementierung-(Issues-1-und-3)">Learnings (Issues 1 und 2)</a></li>
+<li><a href="https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Learnings-w%C3%A4hrend-der-Basisimplementierung-(Issues-1-und-3)">Learnings (Issues 1 und 2)</a></li>
 <li><a href="https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Demoanwendung">Demoanwendung</a></li>
 <li><a href='https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Zeiterfassung'>Zeiterfassung</a></li>
 </ol>
