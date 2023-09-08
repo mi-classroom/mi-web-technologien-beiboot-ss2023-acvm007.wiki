@@ -16,5 +16,8 @@ Um Abspielbare Inhalte immer komplett auf dem Bildschirm anzuzeigen wird bei rei
 ## Funktionalität
 //TBD
 
+## Datenhaltung
+//TBD
+
 ## Bugs
 Da der Browser kein automatisches abspielen von Video- oder Audioquellen zulässt, muss ein solche ARlebnis aktiv vom Anwender gestartet werden. Auch gibt es kein automatisches pausieren der abspielbaren Inhalte sobald das Mesh aus dem Sichtfeld der Kamera verschwindet
