@@ -6,7 +6,7 @@ Die Demoanwendung zu ARlebnispfade erlaubt dem Anwender verschiedene ARlebnisse 
 In diesem Abschnitt wird die Demoanwendung mit ihren Funktionen und Limitationen beschrieben. Ausserdem weden die während der Entwicklung gewonnene Erkenntnisse aus dem Abschnitt [Learnings](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Learnings) hier ergänzt.
 
 ## ARlebnispfade und ARlebnisse
-Es gibt mehrere ARPfade in der Demonawendung, wobei zu Demonstrationszwecken jeder Pfad mit einer anderen Demo ausgestattet ist. Innerhalb jedes ARlebnispfades gibt es zwei reale Events (Landmarks aus Google Maps) und mindestens zwei Location Based Demos sowie jeweils eine Marker Based Demo.
+Es gibt mehrere ARlebnispfade in der Demonawendung, wobei zu Demonstrationszwecken jeder Pfad mit einer anderen Demo ausgestattet ist. Innerhalb jedes ARlebnispfades gibt es zwei reale Events (Landmarks aus Google Maps) und mindestens zwei Location Based Demos sowie jeweils eine Marker Based Demo.
 Um das Laden von eigenen Models im GLTF Format zu demonstrieren bietet der erste ARlebnispfad (Wiehl) sieben Test Cases, davon drei, welche GLTF Models darstellen. Die anderen Test Cases stellen alle einen Würfel mit verschiedenen Texturen (Plain, Video und Bild) dar.
 
 ### Gestaltung der ARlebnisse
