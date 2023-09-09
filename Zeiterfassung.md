@@ -27,4 +27,4 @@
 ## Detais
 | Aufgabe      | Zeitaufwand   |
 |--------------|---------------|
-|Basis Demoanwendung  |30:00 Stunden|
+|Basis Demoanwendung  |30:35 Stunden|
