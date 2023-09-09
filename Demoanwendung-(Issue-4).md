@@ -2,8 +2,10 @@
 <b>
 Die Demoanwendung zu ARlebnispfade erlaubt dem Anwender verschiedene ARlebnisse an verschiedenen vordefinierten Orten zu Triggern. Hierbei kann ein Ereginiss entweder an GPS Koordinaten gebunden sein, oder durch einen Marker gestartet werden. ARlebnisse können aus reinen Geometrischen Formen bestehen, Bilder oder Videos darstellen. Das Laden von eigenen Models im *..glb oder *.gltf Format ist auch unterstüzt, sowie das Abspielen von Animationen in diesen Modellen. Auch ist es möglich auf einem beliebigen Mesh ein Audio abzuspielen. Zu jedem ARLebniss können seperate Informationen hinterlegt werden, die auch ausserhalb des ARLebnisses angesehen werden können. Eine Kartenübersicht ermöglicht dem Anwender die optimalste Route zwischen den ARLebnissen zu finden und seine Anfahrt optimal zu planen.
 </b>
-<hr>
-In diesem Abschnitt wird die Demoanwendung mit ihren Funktionen und Limitationen beschrieben. Ausserdem weden die während der Entwicklung gewonnene Erkenntnisse aus dem Abschnitt [Learnings](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Learnings) hier ergänzt.
+
+***
+
+In diesem Abschnitt wird die Demoanwendung mit ihren Funktionen und Limitationen beschrieben. Ausserdem weden die während der Entwicklung gewonnenen Erkenntnisse aus dem Abschnitt [Learnings](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/Learnings-w%C3%A4hrend-der-Basisimplementierung-(Issues-1-und-3)) hier ergänzt.
 
 ## ARlebnispfade und ARlebnisse
 Es gibt mehrere ARlebnispfade in der Demonawendung, wobei zu Demonstrationszwecken jeder Pfad mit einer anderen Demo ausgestattet ist. Innerhalb jedes ARlebnispfades gibt es zwei reale Events (Landmarks aus Google Maps) und mindestens zwei Location Based Demos sowie jeweils eine Marker Based Demo.
