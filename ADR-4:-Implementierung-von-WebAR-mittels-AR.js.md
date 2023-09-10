@@ -1,5 +1,5 @@
 ## Status
-Superseded by [ADR 5](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-acvm007/wiki/ADR-5%3A-Implementierung-von-WebAR-mittels-WebXR/_edit)
+Approved
 
 ## Kontext
 Für das Projekt gilt es eine Lösung mittels WebAR zu implementieren. Entsprechend muss eine Library eingesetzt werden, die dies ermöglicht.
