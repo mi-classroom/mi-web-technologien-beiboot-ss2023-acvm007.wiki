@@ -75,3 +75,4 @@ Hier werden stichpunktartig alle erkannten Bugs der Demoanwendung aufgelistet
 - Generell besteht noch Nachbesserungsbedarf in Sachen UX (korrekte Anzeige wann das ARlebniss komplett initialisiert ist, anzeigen von Progressbars beim Laden von GLTF Models). Auch Errorhandling kann verbessert werden, da dem User ausser Location Errors keine Fehler angezeigt werden.
 Zum Debugging während der Entwicklung wurde ERUDA verwendet. Es wurde sich aber dazu entschieden ERUDA aus der Production Version herauszuhalten, um das UX nicht zu stören.
 - Im Chrome Browser auf Android spielt das Intro Video in seltenen Fällen nicht ab. Der Rest der Anwendung kann aber problemlos verwendet werden.
+- Die Applikation ist nur im Chrome Browser nutzbar, da Firefox, zumindest auf dem Testgerät, keine Location des Anweders zieht.
